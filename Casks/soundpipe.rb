@@ -1,6 +1,6 @@
 cask "soundpipe" do
-  version "1.0.21"
-  sha256 "6b63293a84633bd6beea879dc53b61238d22bf4138a32a46957ced67c5a2db2e"
+  version "1.0.22"
+  sha256 "8e6c6e43695e0fab4d3e89ee5acb14d5268130f4c0986bb24f8b28ae36a51eb8"
 
   url "https://soundpipe.app/downloads/SoundPipe-#{version}.dmg"
   name "SoundPipe"
@@ -13,6 +13,7 @@ cask "soundpipe" do
   end
 
   auto_updates true
+  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "SoundPipe.app"
