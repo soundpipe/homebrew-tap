@@ -1,6 +1,6 @@
 cask "soundpipe" do
-  version "1.0.22"
-  sha256 "8e6c6e43695e0fab4d3e89ee5acb14d5268130f4c0986bb24f8b28ae36a51eb8"
+  version "1.0.23"
+  sha256 "6e6762c959a7434427201a65716e7e005f42cd7c0e4bd3000684636a40f6c9fb"
 
   url "https://soundpipe.app/downloads/SoundPipe-#{version}.dmg"
   name "SoundPipe"
